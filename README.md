@@ -16,7 +16,3 @@
 
 ### 📫 Connect
 [LinkedIn](https://www.linkedin.com/in/mubeenunnisa-j/)
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Mubeenunnisa&show_icons=true&hide_border=true" />
-</p>
